@@ -1,0 +1,24 @@
+Difference between QA Testing and Dev Testing
+
+QA Testing
+Done to ensure the entire software ecosystem is free of bugs, anomalies and errors.
+Involves QAs putting the entre codebase through multiple, exhaustive tests.
+Conducted after the software has been built.
+Requires collabration between devs, testers and business stakeholders.
+Ensure that the final product is closly aligned with customer expectations.
+Generally comprises multiple test - regression tests, accessbility tests, performance tests, stress tests, etc
+
+Dev Testing
+Done to get rid of many bugs in the code as posibble early in the SDLC
+Involves developers testing their own code.
+Conducted right before devs push their own code to shared repo.
+Requires collabration between multiple devs (for code review such).
+Ensures that newly written code is not riddled with avoidable bugs before it goes into the CI/CD pipeline. 
+
+Explain about Quality control in detail
+Quality control is reactive. focuses on finding and correcting defects.
+Focus the final product itself
+Goal is o identify and fix defects in the current product.
+Timeline is primarily occurs at the end of the development cycle, during the testing phase.
+Usually performed by a dedicated quality control team or specific personnel.
+Inspections, testing, bug fixing and user acceptance testing.
